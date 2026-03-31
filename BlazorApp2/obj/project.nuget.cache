@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "aRaB84z2V7M=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Sefa SECGIN\\Desktop\\ovr\\BlazorApp2\\BlazorApp2\\BlazorApp2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sefa SECGIN\\.nuget\\packages\\mudblazor\\8.2.0\\mudblazor.8.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}

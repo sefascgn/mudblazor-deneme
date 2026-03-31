@@ -1,0 +1,25 @@
+﻿@page "/"
+
+@using MudBlazor
+
+
+<PageTitle>Index</PageTitle>
+
+<h1>Hello, world!</h1>
+
+Welcome to your new app.
+
+<MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="ShowMessage">
+    Tıkla Beni!
+</MudButton>
+
+<MudSnackbarProvider />
+
+@code {
+    [Inject] ISnackbar Snackbar { get; set; }
+
+    void ShowMessage()
+    {
+        Snackbar.Add("MudBlazor çalışıyor!", Severity.Success);
+    }
+}

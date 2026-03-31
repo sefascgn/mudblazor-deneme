@@ -1,0 +1,7 @@
+C:\Users\Sefa SECGIN\Desktop\ovr\BlazorApp2\BlazorApp2\obj\Debug\net6.0\BlazorApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sefa SECGIN\Desktop\ovr\BlazorApp2\BlazorApp2\obj\Debug\net6.0\BlazorApp2.AssemblyInfoInputs.cache
+C:\Users\Sefa SECGIN\Desktop\ovr\BlazorApp2\BlazorApp2\obj\Debug\net6.0\BlazorApp2.AssemblyInfo.cs
+C:\Users\Sefa SECGIN\Desktop\ovr\BlazorApp2\BlazorApp2\obj\Debug\net6.0\BlazorApp2.csproj.CoreCompileInputs.cache
+C:\Users\Sefa SECGIN\Desktop\ovr\BlazorApp2\BlazorApp2\obj\Debug\net6.0\BlazorApp2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Sefa SECGIN\Desktop\ovr\BlazorApp2\BlazorApp2\obj\Debug\net6.0\BlazorApp2.RazorAssemblyInfo.cache
+C:\Users\Sefa SECGIN\Desktop\ovr\BlazorApp2\BlazorApp2\obj\Debug\net6.0\BlazorApp2.RazorAssemblyInfo.cs
